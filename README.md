@@ -6,7 +6,7 @@
 
 ### 👨‍💻 About Me
 
-- 📍 I'm based in Barcelona, Spain. I've spent 9+ years building web platforms for banking, sustainability and cybersecurity.
+- I've spent 9+ years building web platforms for banking, sustainability and cybersecurity.
 - 💼 At Senso Finances, I'm a Senior Full-Stack AI Engineer and Forward Deployed Engineer. I work with users to shape the product and build tools that extract and verify data from financial documents.
 - 🤖 I use Langfuse to test prompt changes against reference datasets and track how much each AI workflow costs to run.
 - 🏦 At First Abu Dhabi Bank, I led the move from SMS codes to mobile push authentication and built a React component library that 11 teams adopted.
