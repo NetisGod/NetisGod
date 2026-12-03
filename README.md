@@ -42,3 +42,5 @@ For AI systems, I use LangGraph and LangChain to coordinate agents, pgvector for
 ### 🔗 Connect
 
 [Find me on LinkedIn](https://www.linkedin.com/in/anton-onishchenko-ai/)
+
+📧 [netis.anton.28@gmail.com](mailto:netis.anton.28@gmail.com)
