@@ -1,20 +1,23 @@
-# Hi 👋, I'm Anton
+# Hi 👋, I'm Anton Onishchenko
 
-### Web development | React, TypeScript & AI
+### Senior Software Engineer | Forward Deployed Engineer
 
 ---
 
 ### 👨‍💻 About Me
 
-- 📍 I'm based in Kyiv.
-- 🗺️ I build interactive maps with React. In Viewpoints, you can browse photos and see where each viewpoint is on the map.
-- 🤖 I use LangGraph to turn price movements and crypto news into market briefs.
+- 📍 I'm based in Barcelona, Spain. I've spent 9+ years building web platforms for banking, sustainability and cybersecurity.
+- 💼 At Senso Finances, I'm a Senior Full-Stack AI Engineer and Forward Deployed Engineer. I work with users to shape the product and build tools that extract and verify data from financial documents.
+- 🤖 I use Langfuse to test prompt changes against reference datasets and track how much each AI workflow costs to run.
+- 🏦 At First Abu Dhabi Bank, I led the move from SMS codes to mobile push authentication and built a React component library that 11 teams adopted.
 
 ---
 
 ### 🧰 Tech Stack
 
-![React, Next.js, TypeScript, JavaScript, Tailwind CSS, Supabase, PostgreSQL, Git and GitHub](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,supabase,postgres,git,github)
+![React, Next.js, TypeScript, Node.js, Python, PostgreSQL, Supabase, Docker and Cypress](https://skillicons.dev/icons?i=react,nextjs,ts,nodejs,python,postgres,supabase,docker,cypress)
+
+For AI systems, I use LangGraph and LangChain to coordinate agents, pgvector for retrieval and Langfuse for evaluation.
 
 ---
 
@@ -32,3 +35,9 @@
 ### 📊 GitHub Stats
 
 [![Anton's total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=NetisGod&theme=radical)](https://github.com/NetisGod?tab=overview)
+
+---
+
+### 🔗 Connect
+
+[Find me on LinkedIn](https://www.linkedin.com/in/anton-onishchenko-ai/)
