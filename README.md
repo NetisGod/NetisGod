@@ -26,6 +26,7 @@ For AI systems, I use LangGraph and LangChain to coordinate agents, pgvector for
 | Project | Description | Stack |
 | --- | --- | --- |
 | 📊 [Crypto AI Platform](https://github.com/NetisGod/crypto-ai-platform) | A crypto dashboard with price charts, market news and AI-generated briefs. | Next.js, TypeScript, LangGraph, Supabase |
+| 💼 [JobAssist](https://jobassist.com/) | I built Auto Apply, which fills out and submits applications for jobs a candidate selects. | TypeScript, Node.js, Playwright, Langfuse |
 | 🗺️ [Viewpoints](https://github.com/NetisGod/Viewpoints-app) | A photo guide to scenic viewpoints with an interactive map. | React, JavaScript, Google Maps |
 
 📌 [All repositories](https://github.com/NetisGod?tab=repositories)
